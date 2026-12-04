@@ -4,7 +4,7 @@ Hi there! 👋 Welcome to **React Rich Text Experience** — aka **react-rtx** �
 
 ---
 
-## Demo: https://rtx-demo.pages.dev/
+## Live Preview: https://react-rtx.damtea.workers.dev
 
 ## ✨ Features
 
